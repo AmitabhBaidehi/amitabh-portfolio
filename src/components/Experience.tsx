@@ -12,7 +12,7 @@ export const Experience: React.FC = () => {
             COMPLETE WORK EXPERIENCE
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-zinc-50 sm:text-4xl">
-            Career Timeline (5 Roles)
+            Work Experience
           </h2>
         </div>
 

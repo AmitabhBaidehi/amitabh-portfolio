@@ -95,7 +95,7 @@ export const portfolioData = {
     },
     awards: {
       countTarget: 2,
-      suffix: 'x Wipro Awards',
+      suffix: ' Wipro Awards',
       title: 'Best Consultant / Technical Expert Award',
       subtext:
         'Aug 2026 & Habit Flagbearer – Building Trust, plus GitHub Copilot – L3.',
@@ -134,17 +134,16 @@ export const portfolioData = {
     },
     {
       id: 'devorbit-ai',
-      title: 'DevOrbit AI – Multi-Agent Software Engineering Platform & SDLC Automation Platform',
+      title: 'DevOrbit AI – Multi-Agent SDLC Automation Platform',
       period: 'Aug 2026 – Present',
       badge: 'Flagship Agentic AI',
       summary:
-        'Multi-agent engineering platform that brings fragmented SDLC stages into one coordinated, governed AI-driven workflow—transforming natural-language requirements into technical documentation, implementation, automated testing, defect resolution, and release-readiness assessment.',
+        'Multi-agent engineering platform that unifies fragmented SDLC stages into one governed AI workflow—from natural-language requirements to implementation, testing, and release readiness.',
       capabilities: [
-        'Orbit Analyst: Converts requirements into structured tasks, architecture documents, and test scenarios.',
-        'Orbit Developer: Implements code and unit tests across Python, .NET, and Node.js with automated fix cycles.',
-        'Orbit QA: Executes tests, performs security scans, manages defects, and evaluates release readiness.',
-        '12-Stage LangGraph Orchestration Engine: Coordinates agents with human approval gates before development and final release, plus automated defect-fix and regression cycles on failed checks.',
-        'Deployment Flexibility: Supports local-first execution (Ollama) and configurable cloud AI providers.',
+        'Orbit Analyst: Converts requirements into structured tasks, architecture docs, and test scenarios.',
+        'Orbit Developer: Implements code and unit tests across Python, .NET, and Node.js with auto-fix cycles.',
+        'Orbit QA: Executes tests, security scans, defect management, and release-readiness checks.',
+        '12-Stage LangGraph Engine: Coordinates agents with human approval gates and local Ollama / cloud AI support.',
       ],
       techStack: [
         'Python',

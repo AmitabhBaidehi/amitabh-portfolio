@@ -16,13 +16,13 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/80" />
         </div>
         <span className="font-mono text-[10px] text-slate-400">
-          {type === 'appbrief' && 'AppBrief.exe // roslyn-sql-analysis'}
-          {type === 'devorbit' && 'devorbit-ai // 12-stage-langgraph'}
-          {type === 'knowledgedesk' && 'KnowledgeDesk // offline-rag-sql'}
-          {type === 'itracker' && 'iTracker // engineering-ops-hub'}
-          {type === 'qctrack' && 'QCTrack // dive-daise-turnback'}
-          {type === 'scansharp' && 'ScanSharp // roslyn-scriptdom-sp'}
-          {type === 'pinchly' && 'Pinchly // flutter-ocr-drift'}
+          {type === 'appbrief' && 'Codebase Intelligence • Nov 2026 – Present'}
+          {type === 'devorbit' && 'Multi-Agent SDLC • Aug 2026 – Present'}
+          {type === 'knowledgedesk' && 'Offline RAG & SQL • Aug 2026 – Nov 2026'}
+          {type === 'itracker' && 'Engineering Operations • Jan 2026 – Sep 2026'}
+          {type === 'qctrack' && 'Quality Governance • Feb 2026 – Jul 2026'}
+          {type === 'scansharp' && 'Code & SQL Auditing • Dec 2025 – May 2026'}
+          {type === 'pinchly' && 'Mobile AI & OCR • Oct 2025 – Apr 2026'}
         </span>
       </div>
 

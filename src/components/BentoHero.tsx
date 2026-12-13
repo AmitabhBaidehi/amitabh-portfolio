@@ -22,9 +22,8 @@ const CountUpNumber: React.FC<{ target: number; suffix: string }> = ({ target, s
   }, [target]);
 
   return (
-    <span>
-      {count}
-      {suffix}
+    <span className="whitespace-nowrap">
+      {`${count}${suffix}`}
     </span>
   );
 };

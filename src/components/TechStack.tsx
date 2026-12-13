@@ -25,7 +25,7 @@ export const TechStack: React.FC = () => {
             CORE TECHNICAL EXPERTISE
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-zinc-50 sm:text-4xl">
-            4-Column Skill Matrix
+            Core Technical Expertise
           </h2>
         </div>
 
