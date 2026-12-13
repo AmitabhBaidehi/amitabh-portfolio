@@ -70,7 +70,7 @@ export const portfolioData = {
     networkBadge: 'Bengaluru, India • Senior .NET & AI Lead',
     summary:
       '10+ years building, modernizing, and leading enterprise .NET and SQL Server systems across Wipro and Dell Technologies. Currently leading a 7-member engineering team for Pratt & Whitney while building offline-first AI tools for codebase analysis, RAG knowledge retrieval, and SDLC automation.',
-    email: 'amitabh.baidehi@outlook.com',
+    email: 'a.baidehi@gmail.com',
     linkedin: 'https://www.linkedin.com/in/amitabh-baidehi/',
     github: 'https://github.com/amitabhbaidehi',
     resumeUrl: '/resume/Amitabh_Baidehi_Resume.pdf',

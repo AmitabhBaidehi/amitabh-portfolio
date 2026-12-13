@@ -54,25 +54,32 @@ export const Navbar: React.FC<NavbarProps> = ({ isDark, toggleTheme, onCopyEmail
           ))}
         </nav>
 
-        {/* Right: Copy Email + Download Resume + Theme Toggle + Hamburger */}
+        {/* Right: Icon-only Copy Email + Download Resume + Theme Toggle + Hamburger */}
         <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             onClick={handleCopy}
             aria-label="Copy Email"
-            className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border border-slate-200 dark:border-white/[0.1] bg-white dark:bg-[#121216] px-2.5 sm:px-3 text-xs font-semibold text-slate-700 dark:text-zinc-200 hover:border-[#F97316]/50 hover:text-[#F97316] transition-colors cursor-pointer whitespace-nowrap"
+            title="Copy Email"
+            className="group relative inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-white/[0.1] bg-white dark:bg-[#121216] text-slate-700 dark:text-zinc-200 hover:border-[#F97316]/50 hover:text-[#F97316] transition-colors cursor-pointer"
           >
-            {copied ? <Check className="h-3.5 w-3.5 text-emerald-500" /> : <Copy className="h-3.5 w-3.5" />}
-            <span className="hidden sm:inline">{copied ? 'Copied!' : 'Copy Email'}</span>
+            {copied ? <Check className="h-4 w-4 text-emerald-500" /> : <Copy className="h-4 w-4" />}
+            <span className="pointer-events-none absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-0.5 text-[10px] font-medium text-white opacity-0 shadow-md transition-opacity group-hover:opacity-100 dark:bg-zinc-800">
+              {copied ? 'Copied!' : 'Copy Email'}
+            </span>
           </button>
 
           <a
             href={portfolioData.profile.resumeUrl}
             download="Amitabh_Baidehi_Resume.pdf"
-            className="hidden sm:inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-xl bg-[#F97316] px-3.5 text-xs font-semibold text-white shadow-md shadow-orange-500/20 hover:bg-orange-600 transition-colors"
+            aria-label="Download Resume"
+            title="Download Resume"
+            className="group relative hidden sm:inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#F97316] text-white shadow-md shadow-orange-500/20 hover:bg-orange-600 transition-colors"
           >
-            <Download className="h-3.5 w-3.5 shrink-0" />
-            Download Resume
+            <Download className="h-4 w-4" />
+            <span className="pointer-events-none absolute -bottom-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-0.5 text-[10px] font-medium text-white opacity-0 shadow-md transition-opacity group-hover:opacity-100 dark:bg-zinc-800">
+              Download Resume
+            </span>
           </a>
 
           <button

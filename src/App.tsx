@@ -12,10 +12,22 @@ import { FooterContact } from './components/FooterContact';
 import { portfolioData } from './data/portfolioData';
 
 export function App() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof window !== 'undefined' && window.matchMedia) {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    return false;
+  });
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 200, damping: 30, restDelta: 0.001 });
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    const handleChange = (e: MediaQueryListEvent) => setIsDark(e.matches);
+    mediaQuery.addEventListener('change', handleChange);
+    return () => mediaQuery.removeEventListener('change', handleChange);
+  }, []);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -47,7 +59,7 @@ export function App() {
       {/* Top Scroll-Linked Progress Bar */}
       <motion.div
         style={{ scaleX }}
-        className="fixed top-0 left-0 right-0 z-50 h-1 origin-left bg-gradient-to-r from-[#4F46E5] via-[#0D9488] to-[#D97706]"
+        className="fixed top-0 left-0 right-0 z-50 h-[2px] origin-left bg-gradient-to-r from-[#4F46E5] via-[#0D9488] to-[#D97706]"
       />
       <Navbar
         isDark={isDark}

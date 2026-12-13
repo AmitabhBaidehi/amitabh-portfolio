@@ -22,13 +22,13 @@ const hoverGlowStyles: Record<Project['accent'], string> = {
 
 export const Projects: React.FC = () => {
   return (
-    <section id="projects" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
+    <section id="projects" className="py-10 sm:py-16 lg:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="inline-block rounded-full bg-[#EEF2FF] dark:bg-indigo-500/15 px-3.5 py-1 font-mono text-xs font-semibold text-[#4F46E5] dark:text-indigo-300">
             SELECTED WORK
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-zinc-50 sm:text-4xl">
+          <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-zinc-50 sm:text-3xl lg:text-4xl">
             Engineering Platforms &amp; AI Tools
           </h2>
           <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-zinc-400">
@@ -36,7 +36,7 @@ export const Projects: React.FC = () => {
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-2">
           {portfolioData.projects.map((project, idx) => (
             <motion.article
               key={project.id}
@@ -45,7 +45,7 @@ export const Projects: React.FC = () => {
               whileHover={{ y: -4 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.4, delay: idx * 0.04 }}
-              className={`rounded-[24px] border border-[#E5E7EB] dark:border-white/[0.08] bg-white dark:bg-[#121216] p-6 sm:p-7 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between ${hoverGlowStyles[project.accent]}`}
+              className={`rounded-[24px] border border-[#E5E7EB] dark:border-white/[0.08] bg-white dark:bg-[#121216] p-4 sm:p-6 lg:p-7 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between ${hoverGlowStyles[project.accent]}`}
             >
               <div className="space-y-5">
                 <ProjectMockup type={project.mockupType} />

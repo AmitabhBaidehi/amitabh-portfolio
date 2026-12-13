@@ -5,18 +5,18 @@ import { portfolioData } from '../data/portfolioData';
 
 export const Experience: React.FC = () => {
   return (
-    <section id="experience" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
+    <section id="experience" className="py-10 sm:py-16 lg:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="inline-block rounded-full bg-[#F0FDFA] dark:bg-teal-500/15 px-3.5 py-1 font-mono text-xs font-semibold text-[#0D9488] dark:text-teal-300">
             COMPLETE WORK EXPERIENCE
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-zinc-50 sm:text-4xl">
+          <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-zinc-50 sm:text-3xl lg:text-4xl">
             Work Experience
           </h2>
         </div>
 
-        <div className="relative mt-10 space-y-6 pl-6 sm:pl-8 before:absolute before:left-[11px] sm:before:left-[15px] before:top-3 before:bottom-3 before:w-0.5 before:bg-gradient-to-b before:from-[#0D9488] before:via-[#4F46E5]/50 before:to-transparent">
+        <div className="relative mt-8 sm:mt-10 space-y-4 sm:space-y-6 pl-5 sm:pl-8 before:absolute before:left-[9px] sm:before:left-[15px] before:top-3 before:bottom-3 before:w-0.5 before:bg-gradient-to-b before:from-[#0D9488] before:via-[#4F46E5]/50 before:to-transparent">
           {portfolioData.experience.map((item, idx) => (
             <motion.div
               key={item.id}
@@ -24,7 +24,7 @@ export const Experience: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.4, delay: idx * 0.06 }}
-              className="relative rounded-[24px] border border-[#E5E7EB] dark:border-white/[0.08] bg-white dark:bg-[#121216] p-6 sm:p-7 shadow-sm"
+              className="relative rounded-[24px] border border-[#E5E7EB] dark:border-white/[0.08] bg-white dark:bg-[#121216] p-4 sm:p-6 lg:p-7 shadow-sm"
             >
               {/* Timeline dot */}
               <span

@@ -18,18 +18,18 @@ const titleAccents: Record<SkillCategory['accent'], string> = {
 
 export const TechStack: React.FC = () => {
   return (
-    <section id="skills" className="py-16 sm:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
+    <section id="skills" className="py-10 sm:py-16 lg:py-20 border-t border-slate-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="inline-block rounded-full bg-orange-50 dark:bg-orange-500/15 px-3.5 py-1 font-mono text-xs font-semibold text-[#F97316] dark:text-orange-300">
             CORE TECHNICAL EXPERTISE
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-zinc-50 sm:text-4xl">
+          <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-zinc-50 sm:text-3xl lg:text-4xl">
             Core Technical Expertise
           </h2>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {portfolioData.skillCategories.map((category, idx) => (
             <motion.div
               key={category.title}
@@ -37,7 +37,7 @@ export const TechStack: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.4, delay: idx * 0.05 }}
-              className={`rounded-[24px] border p-6 shadow-sm ${cardAccents[category.accent]}`}
+              className={`rounded-[24px] border p-4 sm:p-6 shadow-sm ${cardAccents[category.accent]}`}
             >
               <h3 className={`font-display text-base font-extrabold ${titleAccents[category.accent]}`}>
                 {category.title}

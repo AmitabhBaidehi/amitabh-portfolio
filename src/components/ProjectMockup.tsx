@@ -9,7 +9,7 @@ interface ProjectMockupProps {
 export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
   return (
     <div className="overflow-hidden rounded-2xl border border-slate-200/90 dark:border-white/[0.08] bg-slate-950 text-slate-100 shadow-inner">
-      <div className="flex items-center justify-between border-b border-white/10 bg-slate-900/90 px-3.5 py-2">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-slate-900/90 px-3.5 py-2">
         <div className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
@@ -58,7 +58,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
 
         {type === 'devorbit' && (
           <div className="space-y-3">
-            <div className="flex items-center justify-between text-indigo-300">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 text-indigo-300">
               <span>▶ 12-Stage LangGraph Orchestration</span>
               <span className="inline-flex items-center gap-1.5 rounded bg-emerald-500/20 px-2 py-0.5 text-[10px] text-emerald-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -121,7 +121,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
 
         {type === 'itracker' && (
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-indigo-300">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 text-indigo-300">
               <span>Engineering Operations Workspace</span>
               <span className="rounded bg-indigo-500/20 px-1.5 py-0.5 text-[10px]">
                 RBAC + GANTT
@@ -151,7 +151,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
 
         {type === 'scansharp' && (
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-sky-300">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 text-sky-300">
               <span>Code + SQL + SharePoint 2016</span>
               <span className="rounded bg-sky-500/20 px-1.5 py-0.5 text-[10px]">
                 SCRIPTDOM + ROSLYN
@@ -166,7 +166,7 @@ export const ProjectMockup: React.FC<ProjectMockupProps> = ({ type }) => {
 
         {type === 'pinchly' && (
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-orange-300">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 text-orange-300">
               <span>Flutter Local-First Clipper</span>
               <span className="rounded bg-orange-500/20 px-1.5 py-0.5 text-[10px]">
                 ML KIT + DRIFT
